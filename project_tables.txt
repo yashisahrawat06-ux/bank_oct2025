@@ -1,0 +1,23 @@
+Database used ------>SQLite
+
+Table-1 : accounts
+    Fields(Columns)
+        acno integer primary key autoincrement
+        name text 
+        password text
+        adhar text 
+        pan text
+        email text 
+        mob text
+        bal float
+        adr text
+        dob text
+        opendate text 
+
+Table-2 : txn_history 
+    acno integer FK
+    amt float
+    type text 
+    upbal float 
+    txndate text 
+    txnid integer autoincrement

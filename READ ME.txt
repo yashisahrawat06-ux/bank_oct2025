@@ -1,0 +1,8 @@
+first Admin will login using following credentials
+    Acn=-1
+    Pass=Admin
+
+then admin will create customer account and customer will recieve acn/passs on
+given email
+
+then customer will login 
